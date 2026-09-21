@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="GOCIYXT">
+  <rect width="64" height="64" rx="14" fill="#1f6b4f"/>
+  <path d="M32 14c8 0 15 5 18 12H14c3-7 10-12 18-12z" fill="#eaf3ee"/>
+  <rect x="30.5" y="26" width="3" height="22" rx="1.5" fill="#eaf3ee"/>
+  <path d="M32 48c-3 3-6 4-9 4 2-3 5-5 9-6z" fill="#c4693a"/>
+  <text x="32" y="60" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="0" fill="#fff">GOCIYXT</text>
+</svg>
