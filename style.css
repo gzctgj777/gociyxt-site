@@ -17,12 +17,12 @@ a:hover{text-decoration:underline}
 .site-header{border-bottom:1px solid var(--line);background:rgba(255,255,255,.85);backdrop-filter:blur(8px);position:sticky;top:0;z-index:10}
 .site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:66px;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.06em;color:var(--ink)}
-.brand-mark{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--accent);color:#fff;font-weight:800}
+.brand-mark{display:block;width:36px;height:36px;border-radius:10px;background:url("assets/logo-icon.svg") center/contain no-repeat;color:transparent;font-size:0}
 .nav{display:flex;gap:20px;flex-wrap:wrap}
 .nav a{color:var(--ink);font-size:.95rem}
 .nav a:hover{color:var(--accent)}
 
-.hero{background:linear-gradient(160deg,#12211c 0%,#1f3a30 55%,#2b5a46 100%);color:#f2efe7;padding:92px 0 84px}
+.hero{background:linear-gradient(160deg,rgba(18,33,28,.9) 0%,rgba(24,48,39,.78) 52%,rgba(35,74,58,.62) 100%),url("assets/hero-outdoor-1600x900.png") center/cover no-repeat;color:#f2efe7;padding:104px 0 96px}
 .hero h1{font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.12;margin:0 0 16px;letter-spacing:-.02em}
 .lede{font-size:1.08rem;max-width:62ch;color:#d8ded7}
 .cta-row{margin:28px 0 0;display:flex;gap:12px;flex-wrap:wrap}
